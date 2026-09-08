@@ -22,6 +22,11 @@ const nextConfig: NextConfig = {
     qualities: [25, 50, 75, 90, 100],
   },
 
+  // Optimasi build Next.js (Tree shaking untuk library berat)
+  experimental: {
+    optimizePackageImports: ['react-leaflet', 'leaflet', 'aos'],
+  },
+
   // Kompresi response HTTP
   compress: true,
 

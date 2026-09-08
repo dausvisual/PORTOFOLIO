@@ -5,6 +5,7 @@ import { useLanguage } from '../context/LanguageContext';
 
 export default function MyJourney() {
   const [showAllTimeline, setShowAllTimeline] = useState(false);
+  const [isExpanded, setIsExpanded] = useState(false);
   const { language } = useLanguage();
   return (
     <section className="journey-section" id="myjourney">
@@ -21,8 +22,16 @@ export default function MyJourney() {
         </p>
       </div>
 
-      {/* GRID CONTAINER 2 KOLOM */}
-      <div className="journey-content-container new-layout">
+      {!isExpanded ? (
+        <div style={{ textAlign: 'center', margin: '2rem 0' }} data-aos="fade-up">
+          <button className="btn btn-outline-glow" onClick={() => setIsExpanded(true)}>
+            {language === 'en' ? 'View Journey' : 'Lihat Perjalanan'} <i className='bx bx-chevron-down'></i>
+          </button>
+        </div>
+      ) : (
+        <>
+          {/* GRID CONTAINER 2 KOLOM */}
+          <div className="journey-content-container new-layout">
 
         {/* KOLOM KIRI: TIMELINE */}
         <div className="timeline-vertical new-timeline" data-aos="fade-right">
@@ -220,6 +229,14 @@ export default function MyJourney() {
       <div className="journey-map-full" data-aos="fade-up">
         <JourneyMap />
       </div>
+
+          <div style={{ textAlign: 'center', margin: '3rem 0' }}>
+            <button className="btn btn-outline-glow" onClick={() => setIsExpanded(false)}>
+              {language === 'en' ? 'Close Journey' : 'Tutup Perjalanan'} <i className='bx bx-chevron-up'></i>
+            </button>
+          </div>
+        </>
+      )}
 
       <div id="particles-js-education" className="particles-k3"></div>
     </section>

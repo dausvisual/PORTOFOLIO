@@ -15,7 +15,7 @@ export const galleryData = {
     title: "PT. Merdeka Tsingshan Indonesia",
     desc: "Ketua Tim Survei Pengambilan Sampel Air, Udara dan Kebisingan, PT. Merdeka Tsingshan Indonesia",
     periode: "2026", lokasi: "Kabupaten Morowali, Provinsi Sulawesi Tengah", peran: "Ketua Tim", perusahaan: "PT. Laboratorindo Alam Bestari",
-    images: ["/images/projects/mti/mti1.webp", "/images/projects/mti/mti2.webp", "/images/projects/mti/mti3.webp", "/images/projects/mti/mti4.webp"],
+    images: ["/images/projects/mti/mti1.webp", "/images/projects/mti/mti2.webp", "/images/projects/mti/mti3.webp", "/images/projects/mti/mti4.webp", "/images/projects/mti/mti5.webp", "/images/projects/mti/mti6.webp", "/images/projects/mti/mti7.webp", "/images/projects/mti/mti8.webp", "/images/projects/mti/mti9.webp", "/images/projects/mti/mti10.webp", "/images/projects/mti/mti11.webp"],
   },
   msb: {
     title: "PT. Mitra Sulawesi Bersama",
@@ -27,7 +27,7 @@ export const galleryData = {
     title: "Indonesia Morowali Industrial Park",
     desc: "Ketua Tim Survei Pengambilan Sampel Udara, Indonesia Morowali Industrial Park",
     periode: "2026", lokasi: "Kabupaten Morowali, Provinsi Sulawesi Tengah", peran: "Ketua Tim", perusahaan: "PT. Laboratorindo Alam Bestari",
-    images: ["/images/projects/imip/imip1.webp", "/images/projects/imip/imip2.webp"],
+    images: ["/images/projects/imip/imip1.webp", "/images/projects/imip/imip2.webp", "/images/projects/imip/imip3.webp", "/images/projects/imip/imip4.webp", "/images/projects/imip/imip5.webp", "/images/projects/imip/imip6.webp"],
   },
   awk: {
     title: "PT. Anindya Wiraputra Konsult",
