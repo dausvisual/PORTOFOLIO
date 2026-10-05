@@ -3,8 +3,8 @@ import React, { useState } from 'react';
 
 export default function AdminGallery() {
   const [photos] = useState([
-    { id: 1, title: 'Survei Topografi Tambang', url: '/images/field1.webp' },
-    { id: 2, title: 'Penerbangan Drone Area Kota', url: '/images/field2.webp' }
+    { id: 1, title: 'Survei Topografi Tambang', url: '/images/projects/imip/imip1.webp' },
+    { id: 2, title: 'Penerbangan Drone Area Kota', url: '/images/projects/imip/imip2.webp' }
   ]);
   const [isAdding, setIsAdding] = useState(false);
 

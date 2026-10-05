@@ -1,13 +1,10 @@
 import { MetadataRoute } from 'next'
+import { galleryData } from '../data/galleryData'
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  
   // Daftar semua ID proyek untuk diindeks secara dinamis
-  const projectIds = [
-    'vale', 'pam', 'mti', 'msb', 'awk', 'imip', 'igip', 'ihip', 
-    'adp', 'fcm', 'mss', 'bma', 'khubsurat', 'ortho', 'benuanta', 
-    'pandit', 'bira', 'dispar', 'bppwsulsel', 'rmk', 'disperkimtan', 
-    'wihamedia', 'freelance'
-  ]
+  const projectIds = Object.keys(galleryData)
 
   // Daftar ID verifikasi sertifikat
   const verifyIds = [

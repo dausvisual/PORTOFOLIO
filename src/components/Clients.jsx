@@ -295,7 +295,7 @@ export default function Clients() {
                   </div>
                 </div>
                 <p className="testi-text">
-                  "{language === 'en' ? testi.textEn : testi.textId}"
+                  &quot;{language === 'en' ? testi.textEn : testi.textId}&quot;
                 </p>
                 <div className="testi-rating">
                   <i className='bx bxs-star'></i>

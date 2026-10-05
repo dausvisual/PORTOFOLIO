@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useState, use } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import '../verify.css';
 
@@ -68,7 +69,7 @@ function VerifyITS({ data }) {
     <div className="verify-global-container" style={{ background: '#f8fafc' }}>
       <div className="v-its-wrapper" data-aos="fade-up">
         <div className="v-its-sidebar">
-          <img src={data.logo} alt="ITS" className="v-its-logo" />
+          <Image src={data.logo} alt="ITS" className="v-its-logo" width={100} height={100} />
           <h2>Credential Verification</h2>
           <p>Official Academic Registry</p>
           <div className="v-its-badge">
@@ -112,7 +113,7 @@ function VerifyPGP({ data }) {
     <div className="verify-global-container" style={{ background: '#0f172a' }}>
       <div className="v-pgp-wrapper" data-aos="zoom-in">
         <div className="v-pgp-header">
-          <img src={data.logo} alt="PGP Logo" className="v-pgp-logo" />
+          <Image src={data.logo} alt="PGP Logo" className="v-pgp-logo" width={100} height={100} />
           <div className="v-pgp-status">
             <i className='bx bx-check-shield'></i> {data.status} CREDENTIAL
           </div>
@@ -141,7 +142,7 @@ function VerifyLAB({ data }) {
       <div className="v-lab-wrapper" data-aos="fade-in">
         <div className="v-lab-header">
           <div className="v-lab-brand">
-            <img src={data.logo} alt="LAB Logo" className="v-lab-logo" />
+            <Image src={data.logo} alt="LAB Logo" className="v-lab-logo" width={80} height={80} />
             <h2>Credential Dashboard</h2>
           </div>
           <div className="v-lab-status">
@@ -183,7 +184,7 @@ function VerifyIMC({ data }) {
       <div className="v-imc-wrapper" data-aos="flip-up">
         <div className="v-imc-content">
           <div className="v-imc-top">
-            <img src={data.logo} alt="IMC Logo" className="v-imc-logo" />
+            <Image src={data.logo} alt="IMC Logo" className="v-imc-logo" width={120} height={120} />
             <div className="v-imc-status">
               <i className='bx bx-radar'></i> {data.status}
             </div>
@@ -235,7 +236,7 @@ function VerifyBNSP({ data }) {
           <div style={{ width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.5rem' }}>
             <span style={{ color: '#6b7280', fontSize: '0.9rem', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '1px' }}>Halaman Depan</span>
             <div style={{ position: 'relative', width: '100%', maxWidth: '700px', borderRadius: '8px', border: '1px solid #e5e7eb', overflow: 'hidden', boxShadow: '0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)', userSelect: 'none' }} onContextMenu={(e) => e.preventDefault()}>
-              <img src="/images/certificate/Sertifikat SKK FIRDAUS IKRAM_1.webp" alt="Sertifikat Halaman 1" style={{ width: '100%', height: 'auto', display: 'block', WebkitUserDrag: 'none', pointerEvents: 'none' }} />
+              <Image src="/images/certificate/Sertifikat SKK FIRDAUS IKRAM_1.webp" alt="Sertifikat Halaman 1" width={700} height={990} style={{ width: '100%', height: 'auto', display: 'block', WebkitUserDrag: 'none', pointerEvents: 'none' }} />
               <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', height: '60%', backdropFilter: 'blur(8px)', WebkitBackdropFilter: 'blur(8px)', background: 'linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0.9) 60%)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center' }}>
                 <div style={{ background: '#fff', padding: '1.2rem 1.5rem', borderRadius: '8px', border: '1px solid #e5e7eb', boxShadow: '0 4px 20px rgba(0,0,0,0.1)', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.5rem', transform: 'translateY(15px)' }}>
                   <i className='bx bxs-lock-alt' style={{ fontSize: '2.5rem', color: '#16a34a' }}></i>
@@ -249,7 +250,7 @@ function VerifyBNSP({ data }) {
           <div style={{ width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.5rem' }}>
             <span style={{ color: '#6b7280', fontSize: '0.9rem', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '1px' }}>Halaman Belakang</span>
             <div style={{ position: 'relative', width: '100%', maxWidth: '700px', borderRadius: '8px', border: '1px solid #e5e7eb', overflow: 'hidden', boxShadow: '0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)', userSelect: 'none' }} onContextMenu={(e) => e.preventDefault()}>
-              <img src="/images/certificate/Sertifikat SKK FIRDAUS IKRAM_2.webp" alt="Sertifikat Halaman 2" style={{ width: '100%', height: 'auto', display: 'block', WebkitUserDrag: 'none', pointerEvents: 'none' }} />
+              <Image src="/images/certificate/Sertifikat SKK FIRDAUS IKRAM_2.webp" alt="Sertifikat Halaman 2" width={700} height={990} style={{ width: '100%', height: 'auto', display: 'block', WebkitUserDrag: 'none', pointerEvents: 'none' }} />
               <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', height: '70%', backdropFilter: 'blur(8px)', WebkitBackdropFilter: 'blur(8px)', background: 'linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0.9) 60%)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center' }}>
                 <div style={{ background: '#fff', padding: '1.2rem 1.5rem', borderRadius: '8px', border: '1px solid #e5e7eb', boxShadow: '0 4px 20px rgba(0,0,0,0.1)', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.5rem' }}>
                   <i className='bx bxs-lock-alt' style={{ fontSize: '2.5rem', color: '#16a34a' }}></i>

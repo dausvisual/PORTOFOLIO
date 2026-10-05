@@ -3,8 +3,8 @@ import React, { useState } from 'react';
 
 export default function AdminClients() {
   const [photos] = useState([
-    { id: 1, title: 'Client 1', url: '/images/client1.webp' },
-    { id: 2, title: 'Client 2', url: '/images/client2.webp' }
+    { id: 1, title: 'Client 1', url: '/images/client/SCK.webp' },
+    { id: 2, title: 'Client 2', url: '/images/client/AFA.webp' }
   ]);
   const [isAdding, setIsAdding] = useState(false);
 
