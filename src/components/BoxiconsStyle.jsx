@@ -1,18 +1,19 @@
 'use client';
-import React, { useEffect, useState } from 'react';
+import { useEffect, useRef } from 'react';
 
 export default function BoxiconsStyle() {
-  const [media, setMedia] = useState('print');
+  const stylesheet = useRef(null);
 
   useEffect(() => {
-    setMedia('all');
+    if (stylesheet.current) stylesheet.current.media = 'all';
   }, []);
 
   return (
     <link
       rel="stylesheet"
       href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
-      media={media}
+      ref={stylesheet}
+      media="print"
     />
   );
 }

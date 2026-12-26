@@ -1,6 +1,5 @@
 'use client';
 import { useEffect, useState, use } from 'react';
-import Link from 'next/link';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import '../verify.css';

@@ -20,7 +20,7 @@ const poppins = Poppins({
 });
 
 export const metadata = {
-  title: 'Firdaus Ikram, S.PWK | GIS Specialist',
+  title: 'Firdaus Ikram - Portofolio S.PWK',
   description: 'Portofolio Firdaus Ikram - GIS Specialist, Urban Planner, Web GIS Developer, & Drone Mapping profesional.',
   applicationName: 'FIRDAUS IKRAM, S.PWK',
   metadataBase: new URL('https://firdausikram.com'),
@@ -58,14 +58,6 @@ export const metadata = {
     'Konsultan Perencanaan',
     'Surveyor Lingkungan',
     'Surveyor Topografi',
-    'Surveyor Geologi',
-    'Surveyor Hidrologi',
-    'Surveyor Hidro-Oseanografi',
-    'Surveyor Geoteknik',
-    'Surveyor Geologi',
-    'Surveyor Hidrologi',
-    'Surveyor Hidro-Oseanografi',
-    'Surveyor Geoteknik',
     'Surveyor Geologi',
     'Surveyor Hidrologi',
     'Surveyor Hidro-Oseanografi',

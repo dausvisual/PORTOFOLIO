@@ -1,10 +1,12 @@
 // Lokasi File: src/app/admin/layout.jsx
 "use client";
 
-import { useState, useEffect, useRef } from 'react';
+import { useState } from 'react';
+import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 
-export default function AdminLayout({ children }) {
+export default function AdminLayout() {
+  const router = useRouter();
   // === 1. STATE MANAGEMENT ===
   // Hapus penggunaan sessionStorage agar jebakan ter-reset saat halaman di-refresh
   const [isAuthenticated, setIsAuthenticated] = useState(false);
@@ -24,8 +26,6 @@ export default function AdminLayout({ children }) {
       setTrapLevel(1);
       setErrorMessage(''); 
       
-      // Push state dummy agar tombol back di browser bisa ditangkap
-      window.history.pushState({ trap: true }, '');
     } else {
       setErrorMessage('Silakan masukkan password.');
     }
@@ -38,52 +38,9 @@ export default function AdminLayout({ children }) {
     setEscapeClicks(0);
   };
 
-  const trapLevelRef = useRef(trapLevel);
-  const escapeClicksRef = useRef(escapeClicks);
-
-  // Selalu sinkronkan Ref dengan State terbaru tanpa me-retrigger event listener
-  useEffect(() => {
-    trapLevelRef.current = trapLevel;
-    escapeClicksRef.current = escapeClicks;
-  }, [trapLevel, escapeClicks]);
-
-  // === TANGKAP TOMBOL BACK (BROWSER/PONSEL) ===
-  useEffect(() => {
-    const handlePopState = (e) => {
-      const currentTrap = trapLevelRef.current;
-      const currentClicks = escapeClicksRef.current;
-
-      if (currentTrap === 1) {
-        setTrapLevel(2);
-      } else if (currentTrap === 2) {
-        if (currentClicks < 6) {
-          setEscapeClicks(prev => prev + 1);
-        } else {
-          // Lepaskan jebakan
-          handleLogout();
-          window.location.href = '/';
-        }
-      }
-    };
-    
-    if (isAuthenticated) {
-      // 2. Beri 7 lapis buffer history saat jebakan pertama aktif!
-      // Mendorong di awal lebih aman dari blokir history Chrome/Safari
-      for (let i = 0; i < 7; i++) {
-        window.history.pushState({ trapCount: i }, '', window.location.href);
-      }
-      window.addEventListener('popstate', handlePopState);
-    }
-    
-    return () => {
-      window.removeEventListener('popstate', handlePopState);
-    };
-  }, [isAuthenticated]);
-
-  // === TANGKAP TOMBOL BACK DI LAYAR ===
   const handleOnScreenBack = () => {
-    const currentTrap = trapLevelRef.current;
-    const currentClicks = escapeClicksRef.current;
+    const currentTrap = trapLevel;
+    const currentClicks = escapeClicks;
     
     if (currentTrap === 1) {
       setTrapLevel(2);
@@ -92,7 +49,7 @@ export default function AdminLayout({ children }) {
         setEscapeClicks(prev => prev + 1);
       } else {
         handleLogout();
-        window.location.href = '/';
+        router.replace('/');
       }
     }
   };
